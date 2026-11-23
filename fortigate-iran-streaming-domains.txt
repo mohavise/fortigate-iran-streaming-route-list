@@ -36,12 +36,6 @@ account.tv.ir
 *.account.tv.ir
 account.tva.ir
 *.account.tva.ir
-adc1.irib.ir
-*.adc1.irib.ir
-adc2.irib.ir
-*.adc2.irib.ir
-adc3.irib.ir
-*.adc3.irib.ir
 anten.ir
 *.anten.ir
 aparat.com
@@ -564,8 +558,6 @@ fa.ifilmtv.ir
 *.fa.ifilmtv.ir
 fa2.ifilmtv.ir
 *.fa2.ifilmtv.ir
-fani-app.irib.ir
-*.fani-app.irib.ir
 filimo.com
 *.filimo.com
 gateway.anten.ir
@@ -722,8 +714,6 @@ img.tv.ir
 *.img.tv.ir
 img.tva.ir
 *.img.tva.ir
-imrl.arc.irib.ir
-*.imrl.arc.irib.ir
 imvbox.com
 *.imvbox.com
 irib.ir
@@ -1142,10 +1132,6 @@ search.tv.ir
 *.search.tv.ir
 search.tva.ir
 *.search.tva.ir
-sepehrapi.irib.ir
-*.sepehrapi.irib.ir
-sepehrstb.irib.ir
-*.sepehrstb.irib.ir
 shabakema.com
 *.shabakema.com
 socket.anten.ir
@@ -1346,16 +1332,12 @@ stream.tva.ir
 *.stream.tva.ir
 streaming.imvbox.com
 *.streaming.imvbox.com
-stv.irib.ir
-*.stv.irib.ir
 tamasha.com
 *.tamasha.com
 televika.com
 *.televika.com
 telewebion.com
 *.telewebion.com
-test.ca.irib.ir
-*.test.ca.irib.ir
 tv.anten.ir
 *.tv.anten.ir
 tv.aparat.com
@@ -1512,8 +1494,6 @@ vod.tv.ir
 *.vod.tv.ir
 vod.tva.ir
 *.vod.tva.ir
-website-staging.imvbox.com
-*.website-staging.imvbox.com
 www.anten.ir
 *.www.anten.ir
 www.aparat.com
@@ -1536,8 +1516,6 @@ www.namasha.com
 *.www.namasha.com
 www.namava.ir
 *.www.namava.ir
-www.new.imvbox.com
-*.www.new.imvbox.com
 www.sabaidea.com
 *.www.sabaidea.com
 www.sabavision.com
@@ -1554,7 +1532,3 @@ www.tv.ir
 *.www.tv.ir
 www.tva.ir
 *.www.tva.ir
-www.www3.live.irib.ir
-*.www.www3.live.irib.ir
-www3.live.irib.ir
-*.www3.live.irib.ir
