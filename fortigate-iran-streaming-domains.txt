@@ -840,8 +840,6 @@ m.tv.ir
 *.m.tv.ir
 m.tva.ir
 *.m.tva.ir
-mail.anten.ir
-*.mail.anten.ir
 media.anten.ir
 *.media.anten.ir
 media.aparat.com
@@ -918,14 +916,14 @@ mobile.tv.ir
 *.mobile.tv.ir
 mobile.tva.ir
 *.mobile.tva.ir
-monazereh.anten.ir
-*.monazereh.anten.ir
 mp4.ir
 *.mp4.ir
 namasha.com
 *.namasha.com
 namava.ir
 *.namava.ir
+new.imvbox.com
+*.new.imvbox.com
 payment.anten.ir
 *.payment.anten.ir
 payment.aparat.com
@@ -1080,8 +1078,6 @@ s.tv.ir
 *.s.tv.ir
 s.tva.ir
 *.s.tva.ir
-s1-arvan-edge.anten.ir
-*.s1-arvan-edge.anten.ir
 s44.namasha.com
 *.s44.namasha.com
 s45.namasha.com
@@ -1336,14 +1332,10 @@ stream.tva.ir
 *.stream.tva.ir
 tamasha.com
 *.tamasha.com
-tehran01.shatel.edge.anten.ir
-*.tehran01.shatel.edge.anten.ir
 televika.com
 *.televika.com
 telewebion.com
 *.telewebion.com
-tools.anten.ir
-*.tools.anten.ir
 tv.anten.ir
 *.tv.anten.ir
 tv.aparat.com
@@ -1500,6 +1492,8 @@ vod.tv.ir
 *.vod.tv.ir
 vod.tva.ir
 *.vod.tva.ir
+website-staging.imvbox.com
+*.website-staging.imvbox.com
 www.anten.ir
 *.www.anten.ir
 www.aparat.com
@@ -1522,6 +1516,8 @@ www.namasha.com
 *.www.namasha.com
 www.namava.ir
 *.www.namava.ir
+www.new.imvbox.com
+*.www.new.imvbox.com
 www.sabaidea.com
 *.www.sabaidea.com
 www.sabavision.com
