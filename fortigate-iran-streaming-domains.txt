@@ -1078,18 +1078,6 @@ s.tv.ir
 *.s.tv.ir
 s.tva.ir
 *.s.tva.ir
-s44.namasha.com
-*.s44.namasha.com
-s45.namasha.com
-*.s45.namasha.com
-s47.namasha.com
-*.s47.namasha.com
-s50.namasha.com
-*.s50.namasha.com
-s51.namasha.com
-*.s51.namasha.com
-s52.namasha.com
-*.s52.namasha.com
 sabaidea.com
 *.sabaidea.com
 sabavision.com
@@ -1290,8 +1278,6 @@ static3.tv.ir
 *.static3.tv.ir
 static3.tva.ir
 *.static3.tva.ir
-stats.namasha.com
-*.stats.namasha.com
 stream.anten.ir
 *.stream.anten.ir
 stream.aparat.com
