@@ -436,18 +436,6 @@ dl.tv.ir
 *.dl.tv.ir
 dl.tva.ir
 *.dl.tva.ir
-dl10.mp4.ir
-*.dl10.mp4.ir
-dl11.mp4.ir
-*.dl11.mp4.ir
-dl12.mp4.ir
-*.dl12.mp4.ir
-dl15.mp4.ir
-*.dl15.mp4.ir
-dl16.mp4.ir
-*.dl16.mp4.ir
-dl24.mp4.ir
-*.dl24.mp4.ir
 download.anten.ir
 *.download.anten.ir
 download.aparat.com
@@ -852,8 +840,6 @@ m.tv.ir
 *.m.tv.ir
 m.tva.ir
 *.m.tva.ir
-mail.mp4.ir
-*.mail.mp4.ir
 media.anten.ir
 *.media.anten.ir
 media.aparat.com
